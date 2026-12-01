@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.1.2"
+  version: "3.1.0"
 
 package:
   name: glow-md
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/charmbracelet/glow/archive/v${{ version }}.tar.gz
-  sha256: 1b933139da1d08647bf5b3f112cab9548fdc2b40c056c7fa3d84d8706de5265a
+  sha256: 84e681f919fdbc0d004d4b8bf04bf9ea270de849763f324220264f97ce98e4d6
 
 build:
   number: 0
